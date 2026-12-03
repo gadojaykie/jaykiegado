@@ -1093,9 +1093,21 @@ p {
   text-align: right;
 }
 
-.pricing-terms h3 {
-  margin-bottom: 18px;
+.pricing-terms summary {
+  color: var(--ink);
   font-size: 1.2rem;
+  font-weight: 800;
+  cursor: pointer;
+  list-style-position: outside;
+}
+
+.pricing-terms summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+}
+
+.pricing-terms[open] summary {
+  margin-bottom: 18px;
 }
 
 .pricing-terms ol {
